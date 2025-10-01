@@ -1,0 +1,91 @@
+import random
+dice_hist1=[]
+dice_hist2=[]
+dice_hist3=[]
+dice_hist4=[]
+pos_hist1=[]
+pos_hist2=[]
+pos_hist3=[]
+pos_hist4=[]
+n=int(input("enter board size"))
+size=n*n
+i=0
+while True:
+    print("player1 dice is roling")
+    dice_hist1.append(random.randint(1,6))
+    print(f"got {dice_hist1[-1]}")
+    if len(pos_hist1)==0:
+        if dice_hist1[-1]>size:
+            pos_hist1.append(0)
+        else:
+            pos_hist1.append(dice_hist1[-1])
+    else:
+        if pos_hist1[-1]+dice_hist1[-1]>size:
+            pass
+        else:
+            pos_hist1.append(pos_hist1[-1]+dice_hist1[-1])
+    if pos_hist1[-1]==size:
+        print(pos_hist1)
+        print("player1 won")
+        break
+    print("player2 dice is roling")
+    dice_hist2.append(random.randint(1,6))
+    print(f"got {dice_hist1[-1]}")
+    if len(pos_hist2)==0:
+        if dice_hist2[-1]>size:
+            pos_hist2.append(0)
+        else:
+            pos_hist2.append(dice_hist2[-1])
+    else:
+        if pos_hist2[-1]+dice_hist2[-1]>size:
+            pass
+        else:
+            pos_hist2.append(pos_hist2[-1]+dice_hist2[-1])
+    if pos_hist2[-1]==size:
+        print(pos_hist2)
+        print("player2 won")
+        break
+    print("player3 dice is roling")
+    dice_hist3.append(random.randint(1,6))
+    print(f"got {dice_hist1[-1]}")
+    if len(pos_hist3)==0:
+        if dice_hist3[-1]>size:
+            pos_hist3.append(0)
+        else:
+            pos_hist3.append(dice_hist3[-1])
+    else:
+        if pos_hist3[-1]+dice_hist3[-1]>size:
+            pass
+        else:
+            pos_hist3.append(pos_hist3[-1]+dice_hist3[-1])
+    if pos_hist3[-1]==size:
+        print(pos_hist3)
+        print("player3 won")
+        break
+    print("player4 dice is roling")
+    dice_hist4.append(random.randint(1,6))
+    print(f"got {dice_hist1[-1]}")
+    if len(pos_hist4)==0:
+        if dice_hist4[-1]>size:
+            pos_hist4.append(0)
+        else:
+            pos_hist4.append(dice_hist4[-1])
+    else:
+        if pos_hist4[-1]+dice_hist4[-1]>size:
+            pass
+        else:
+            pos_hist4.append(pos_hist4[-1]+dice_hist4[-1])
+    if pos_hist4[-1]==size:
+        print(pos_hist4)
+        print("player4 won")
+        break 
+    #i+=1
+print(f"player 1 dice history {dice_hist1}")
+print(f"player 2 dice history {dice_hist2}")
+print(f"player 3 dice history {dice_hist3}")
+print(f"player 4 dice history {dice_hist4}")
+print(f"player 1 position history {pos_hist1}")
+print(f"player 2 position history {pos_hist2}")
+print(f"player 3 position history {pos_hist3}")
+print(f"player 4 position history {pos_hist4}")
+    
